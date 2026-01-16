@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html class="scroll-smooth dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Discovery - Discover Amazing Products</title>
+<meta content="A modern e-commerce platform for discovering and managing unique products." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#6366f1", // Indigo-500 for better contrast on dark
+              "background-dark": "#0f172a",
+              "surface-dark": "#1e293b",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+              'xl': '1rem',
+              '2xl': '1.5rem',
+            },
+          },
+        },
+      };
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .glass {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-slate-200 antialiased selection:bg-primary/30">
+<nav class="sticky top-0 z-50 glass border-b border-slate-800/60">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-16 items-center">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 font-bold text-xl tracking-tight text-primary" href="#">
+<span class="material-symbols-outlined">explore</span>
+                    Discovery
+                </a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-300 hover:text-white transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-slate-300 hover:text-white transition-colors" href="#browse">Browse Items</a>
+<a class="text-sm font-medium text-slate-300 hover:text-white transition-colors" href="#features">Features</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white px-6 py-2 rounded-full font-semibold text-sm hover:brightness-110 transition-all shadow-lg shadow-primary/20">
+                    Login
+                </button>
+</div>
+</div>
+</div>
+</nav>
+<section class="relative overflow-hidden pt-20 pb-24 lg:pt-32 lg:pb-40">
+<div class="absolute top-0 right-0 -z-10 w-full h-full opacity-20 pointer-events-none">
+<div class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-primary rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[400px] h-[400px] bg-blue-600 rounded-full blur-[100px] opacity-30"></div>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl">
+<h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight mb-8 leading-[1.1] text-white">
+                Discover <span class="text-primary">Amazing</span> Products
+            </h1>
+<p class="text-lg lg:text-xl text-slate-400 mb-10 leading-relaxed max-w-xl">
+                Explore our curated collection of high-quality items designed to elevate your lifestyle. Start exploring the future of e-commerce today.
+            </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:translate-y-[-2px] transition-all shadow-xl shadow-primary/30" href="#browse">
+                    Start Exploring
+                </a>
+<a class="px-8 py-4 rounded-xl font-bold text-lg border border-slate-700 bg-slate-800/30 hover:bg-slate-800 hover:border-slate-600 transition-all text-white" href="#how-it-works">
+                    Learn More
+                </a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-900/30" id="features">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold mb-4 text-white">Powerful Features</h2>
+<p class="text-slate-400">Everything you need to discover and manage items</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 rounded-2xl border border-slate-800 bg-surface-dark/40 hover:border-primary/50 hover:bg-surface-dark/60 transition-all group">
+<div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Fast Search</h3>
+<p class="text-slate-400 leading-relaxed">Find exactly what you're looking for with our lightning-fast indexing technology.</p>
+</div>
+<div class="p-8 rounded-2xl border border-slate-800 bg-surface-dark/40 hover:border-primary/50 hover:bg-surface-dark/60 transition-all group">
+<div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Secure Transactions</h3>
+<p class="text-slate-400 leading-relaxed">Top-tier security protocols to ensure your data and payments are always protected.</p>
+</div>
+<div class="p-8 rounded-2xl border border-slate-800 bg-surface-dark/40 hover:border-primary/50 hover:bg-surface-dark/60 transition-all group">
+<div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<h3 class="text-xl font-bold mb-3 text-white">Curated Selection</h3>
+<p class="text-slate-400 leading-relaxed">Only the best products make it onto our platform, hand-picked by our team.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-1/2 relative">
+<div class="relative z-10 rounded-3xl overflow-hidden border border-slate-800 shadow-2xl">
+<img alt="About our team" class="w-full h-[500px] object-cover brightness-90 grayscale-[0.2]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYe_UvYaLnORInKnCxUifLBYE_02BM6w9lHUS2noWyBsWKNv46-_KCeeWJLt03f7BFES2q59JAHtAhahw9oE1kU9wnKdAI-zUX1czZ-SWc4n9qNymxaT545I9KPQGaJTcDrJW_wZ-zjXg_3ryPypMXJRHe-gVco6_MPVKne1IuQYchADsw-5tTlARngYRxoQDdeImzErhRqGTXC2xi0PIVQopuL5dhxkK0BAqugzDsptbb8kK_sgD_DPK9ZKZC_oI4s85qPuI9dr4"/>
+</div>
+<div class="absolute -bottom-6 -right-6 w-64 h-64 bg-primary/20 rounded-full -z-10 blur-3xl"></div>
+</div>
+<div class="lg:w-1/2">
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">About Us</span>
+<h2 class="text-4xl font-bold mb-6 leading-tight text-white">We are redefining the way people discover products.</h2>
+<p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                    Born from a desire to simplify the shopping experience, Discovery brings together the world's most innovative brands into a single, cohesive platform. Our mission is to connect quality-seeking customers with creators who care.
+                </p>
+<div class="grid grid-cols-2 gap-6">
+<div>
+<div class="text-3xl font-extrabold text-primary mb-1">10k+</div>
+<div class="text-sm font-medium text-slate-500 uppercase">Products</div>
+</div>
+<div>
+<div class="text-3xl font-extrabold text-primary mb-1">500+</div>
+<div class="text-sm font-medium text-slate-500 uppercase">Brands</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-900/50" id="browse">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-3xl font-bold mb-2 text-white">Featured Items</h2>
+<p class="text-slate-400">The most popular picks this week</p>
+</div>
+<div class="flex gap-2">
+<button class="p-3 rounded-xl border border-slate-800 bg-slate-800/40 hover:bg-slate-700 hover:border-slate-600 transition-all text-white">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-3 rounded-xl border border-slate-800 bg-slate-800/40 hover:bg-slate-700 hover:border-slate-600 transition-all text-white">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group bg-surface-dark/40 rounded-2xl overflow-hidden border border-slate-800 shadow-lg hover:shadow-primary/5 transition-all hover:translate-y-[-4px] hover:border-slate-700">
+<div class="relative aspect-square overflow-hidden bg-slate-800">
+<img alt="Product 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 brightness-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6reep10g9YjXjHNysebx7SI1DE-FNgaxYoeJf9FGcU-aP6oDEuxlFT6c5uQT8yNCDFsZ4ubAgMsITk8iC9pBGl3J_wOztWtrzOs_HikWAZzx1TW5bQw75hu8E36bQr-bmYsx-g_jdVtmJnEwFYttFJc91cxfssfFYbImC5YW-AhO22H6kcx_cibVmMiaqe2r3p2jEL3qpD4493BK-LHxMrVaNjKRCBvtkTlaHdBdpx45AeJaS6P1dao7YGnJ8EFBnQkr7itDf1fI"/>
+<span class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded">New</span>
+</div>
+<div class="p-5">
+<h3 class="font-bold mb-1 text-white">Ultra Boost Sneakers</h3>
+<p class="text-slate-400 text-sm mb-4">Performance footwear</p>
+<div class="flex justify-between items-center">
+<span class="text-primary font-extrabold text-lg">$189.99</span>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white p-2 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group bg-surface-dark/40 rounded-2xl overflow-hidden border border-slate-800 shadow-lg hover:shadow-primary/5 transition-all hover:translate-y-[-4px] hover:border-slate-700">
+<div class="relative aspect-square overflow-hidden bg-slate-800">
+<img alt="Product 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 brightness-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmycURFh_JOIMGJO0XwWmk1kkrkpXa_DE4zaQ4dRcv1CXy23TIagqGPsY89NVLuhTW8xp5qX4miBJyMp0Frt-2D47PNuPS5pxxbbqZc9i2UmLN5aRgEhTPtiUdjhzI7IOy4iD0tTUCq_2Uv_WQ6dxsfZakY89DuUNNQxRl4yqSQahYdENU4LESwZwrprbV_bfaLlLEWnHEKsoJIVLoPF69qOK_BUtYjNtm-L7kdQXb88IOKhEojVKAbzne0KxZrjHYz_7wwqW3Kbg"/>
+</div>
+<div class="p-5">
+<h3 class="font-bold mb-1 text-white">Wireless Headphones</h3>
+<p class="text-slate-400 text-sm mb-4">Noise cancelling audio</p>
+<div class="flex justify-between items-center">
+<span class="text-primary font-extrabold text-lg">$249.99</span>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white p-2 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group bg-surface-dark/40 rounded-2xl overflow-hidden border border-slate-800 shadow-lg hover:shadow-primary/5 transition-all hover:translate-y-[-4px] hover:border-slate-700">
+<div class="relative aspect-square overflow-hidden bg-slate-800">
+<img alt="Product 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 brightness-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgyoOvoJtzDVyfu3oD8prH0laCfwz1gd8QKscv0WFEYsCjLaXO2DVJF4eboV6tvVZwuUeEHcrUJd-uZlDqrXDLOM91ZLxhdtI9twdXi3j_x8lgS92oRLQGoBw1BPfl-8YEzOpGsQs-Zocu7VkaJ5Ys2sFTpJeie6Ahc7J9v5ZM84vbYCoYeBwou4EAglFex72Qeob2T1b6rffRIlZ_NDmF_9c98zFOZni6LlwvsZetn635qLhFJ2rZSh6xq749G_5RQcAU7qVUF48"/>
+</div>
+<div class="p-5">
+<h3 class="font-bold mb-1 text-white">Minimalist Watch</h3>
+<p class="text-slate-400 text-sm mb-4">Timeless design</p>
+<div class="flex justify-between items-center">
+<span class="text-primary font-extrabold text-lg">$129.99</span>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white p-2 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group bg-surface-dark/40 rounded-2xl overflow-hidden border border-slate-800 shadow-lg hover:shadow-primary/5 transition-all hover:translate-y-[-4px] hover:border-slate-700">
+<div class="relative aspect-square overflow-hidden bg-slate-800">
+<img alt="Product 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 brightness-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcL36CYZ6FEooNJ9kkrY6VOVsB97dZrj2KX4eIGDh1XBCyFoxvRloyWTucI0NPxnUk9SMGV23kgAK5weYwHuBWBhv8X4s4FjEuaI0kXYBRl9oRbq82j6DG0IiJ_l6celRMB7KCBxYVgTA7hmm5mfY31fpzryG_83iYGr8GoYGB2wQ2Vp3OAVe8zMm_vdF2ayc_GD5y-VQwWbOQrS88-PwAueAQlCsoimPrX3yvAD6v4S5QM2oQ4Pnv3rzgUApLLRZOvX46-BKagic"/>
+</div>
+<div class="p-5">
+<h3 class="font-bold mb-1 text-white">Premium Sunglasses</h3>
+<p class="text-slate-400 text-sm mb-4">UV protection polarized</p>
+<div class="flex justify-between items-center">
+<span class="text-primary font-extrabold text-lg">$159.99</span>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white p-2 rounded-lg transition-all">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24" id="how-it-works">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-20">
+<h2 class="text-3xl font-bold mb-4 text-white">How It Works</h2>
+<p class="text-slate-400 max-w-lg mx-auto">Three simple steps to start your discovery journey.</p>
+</div>
+<div class="relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-slate-800 -z-10"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="bg-background-dark px-4">
+<div class="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg shadow-primary/30">
+<span class="text-2xl font-black italic">1</span>
+</div>
+<h3 class="text-xl font-bold mb-4 text-white">Create Account</h3>
+<p class="text-slate-400">Join our community in seconds and set up your preferences.</p>
+</div>
+<div class="bg-background-dark px-4">
+<div class="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg shadow-primary/30">
+<span class="text-2xl font-black italic">2</span>
+</div>
+<h3 class="text-xl font-bold mb-4 text-white">Discover Items</h3>
+<p class="text-slate-400">Browse through thousands of unique products and curated lists.</p>
+</div>
+<div class="bg-background-dark px-4">
+<div class="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mx-auto mb-8 shadow-lg shadow-primary/30">
+<span class="text-2xl font-black italic">3</span>
+</div>
+<h3 class="text-xl font-bold mb-4 text-white">Manage &amp; Shop</h3>
+<p class="text-slate-400">Add to your wishlist or complete your purchase with one click.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-900/40">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="p-8 bg-surface-dark/50 rounded-3xl border border-slate-800 shadow-lg hover:border-slate-700 transition-colors">
+<div class="flex items-center gap-4 mb-6">
+<img alt="User" class="w-12 h-12 rounded-full object-cover border-2 border-slate-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ5Kh99CN2hUKsKblMbCp_B9w_7UTQfJeKhtqznwY4soJO-Se4FYIh-FtSVK0nGuYTPkgxPGENLo8SBDEYEPwetuKIWLgwo4RMznbIT7DCNTavDTVCdAg3ghFaU8UGrzb0hrHOMgY4JcnzEQzX1TPmx2TwDfIiwREzTFt3VXgCpFy2khZVRW0R4hAzeQlL9FqWiFbFs4g1BFRgWI3U4qEZom5oFVuwQnemq-oKNMGCvXQuMtX_wJvEr0a6qVoQQGMuqmF1V-UM-is"/>
+<div>
+<div class="font-bold text-white">Sarah Jenkins</div>
+<div class="text-xs text-slate-500 uppercase tracking-tighter">Verified Buyer</div>
+</div>
+</div>
+<p class="text-slate-400 italic leading-relaxed">"The discovery process here is unlike any other platform. I've found so many unique items that I couldn't find anywhere else."</p>
+</div>
+<div class="p-8 bg-surface-dark/50 rounded-3xl border border-slate-800 shadow-lg hover:border-slate-700 transition-colors">
+<div class="flex items-center gap-4 mb-6">
+<img alt="User" class="w-12 h-12 rounded-full object-cover border-2 border-slate-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPTWhW36yxZlRZMSxwg7MpkqZ-wmvhCpM6H3_-FMMz__8L0QBNnBWQIP2HRfdKCoeYolffugqMHnd1iKvf0jw5dR0JFpx0BCWoPhkBm1iSUYr3Th0ssddc72M0aSAvvhIRc8Beg9VUVchCp7ZpZOFfpgO6SJ_ap3ac4xVkJ-B3GdINFkslvZiweCc-ZcsFzG-g1rS4aq8IeF6yD_aPYb0-4TGzDn8IOSUAUlDLpIepJQMEHxu7YZHCtizeG5vgE8RFyZ1XBJ0qZFY"/>
+<div>
+<div class="font-bold text-white">Michael Chen</div>
+<div class="text-xs text-slate-500 uppercase tracking-tighter">Power User</div>
+</div>
+</div>
+<p class="text-slate-400 italic leading-relaxed">"I love how clean the interface is. Managing my saved items and discovering new brands is actually a joyful experience."</p>
+</div>
+<div class="p-8 bg-surface-dark/50 rounded-3xl border border-slate-800 shadow-lg hover:border-slate-700 transition-colors">
+<div class="flex items-center gap-4 mb-6">
+<img alt="User" class="w-12 h-12 rounded-full object-cover border-2 border-slate-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdb12TvTdBf861pDHshHucSqdbjHSpT-uwbyQsebOZh77VCb2g3sOr4ssDbRcyXCaEpatwaxziMbjoFYtMd9v5c5Mm8ewgd8Faoq8ChQyFcbw0SupsFeXb6RWAM1GYlX1oNIk3m_njYy7YcOx8MktyM5wuWt7X8Lld4EjtAYebPH3yfMteccoa18GNkOseTERELHtWtaT1YlQi9A_1SDiwVOmgfkT_0HrdzO3pKa5f5lk5xk86elHcAVoGoWpx3TF09oCCxViRf2c"/>
+<div>
+<div class="font-bold text-white">Elena Rodriguez</div>
+<div class="text-xs text-slate-500 uppercase tracking-tighter">Designer</div>
+</div>
+</div>
+<p class="text-slate-400 italic leading-relaxed">"Beautiful design and even better selection. This is my go-to site for gifting and personal splurges alike."</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-primary rounded-[3rem] p-12 lg:p-24 text-center text-white relative overflow-hidden shadow-2xl shadow-primary/20">
+<div class="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none">
+<svg height="100%" preserveAspectRatio="none" viewBox="0 0 100 100" width="100%">
+<path d="M0 100 C 20 0 50 0 100 100" fill="transparent" stroke="white" stroke-width="0.5"></path>
+<path d="M0 80 C 30 20 60 20 100 80" fill="transparent" stroke="white" stroke-width="0.5"></path>
+</svg>
+</div>
+<h2 class="text-4xl lg:text-5xl font-extrabold mb-6 relative z-10">Join the Future of Discovery</h2>
+<p class="text-white/80 text-lg mb-12 max-w-2xl mx-auto relative z-10">Subscribe to our newsletter and get notified about the latest drops and exclusive offers.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto relative z-10">
+<input class="flex-grow bg-white/10 border border-white/20 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-white/50 placeholder-white/60 text-white" placeholder="Enter your email" type="email"/>
+<button class="bg-white text-primary font-bold px-8 py-4 rounded-2xl hover:bg-slate-100 transition-all active:scale-95">Join Now</button>
+</form>
+</div>
+</div>
+</section>
+<footer class="bg-slate-950 pt-20 pb-10 border-t border-slate-800/60">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-20">
+<div class="col-span-2 lg:col-span-2">
+<a class="flex items-center gap-2 font-bold text-2xl tracking-tight text-primary mb-6" href="#">
+<span class="material-symbols-outlined">explore</span>
+                    Discovery
+                </a>
+<p class="text-slate-400 max-w-xs mb-8">
+                    The ultimate destination for modern consumers to discover, manage, and shop the world's most innovative products.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-900 flex items-center justify-center text-slate-400 border border-slate-800 hover:text-primary hover:border-primary/50 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-900 flex items-center justify-center text-slate-400 border border-slate-800 hover:text-primary hover:border-primary/50 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">groups</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-900 flex items-center justify-center text-slate-400 border border-slate-800 hover:text-primary hover:border-primary/50 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-white">Platform</h4>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Browse Products</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Featured Items</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Categories</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">New Drops</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-white">Company</h4>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-white">Support</h4>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Return Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-800/60 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
+<p>© 2024 Discovery Landing. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-primary transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>

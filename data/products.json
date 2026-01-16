@@ -1,0 +1,129 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ultra Boost Sneakers",
+      "description": "High-performance running shoes with responsive cushioning and energy return. Perfect for athletes and casual runners alike.",
+      "category": "Performance footwear",
+      "price": 189.99,
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuA6reep10g9YjXjHNysebx7SI1DE-FNgaxYoeJf9FGcU-aP6oDEuxlFT6c5uQT8yNCDFsZ4ubAgMsITk8iC9pBGl3J_wOztWtrzOs_HikWAZzx1TW5bQw75hu8E36bQr-bmYsx-g_jdVtmJnEwFYttFJc91cxfssfFYbImC5YW-AhO22H6kcx_cibVmMiaqe2r3p2jEL3qpD4493BK-LHxMrVaNjKRCBvtkTlaHdBdpx45AeJaS6P1dao7YGnJ8EFBnQkr7itDf1fI",
+      "badge": "New",
+      "stock": 45,
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "name": "Wireless Headphones",
+      "description": "Premium noise-cancelling wireless headphones with 30-hour battery life. Immerse yourself in crystal-clear audio quality.",
+      "category": "Noise cancelling audio",
+      "price": 249.99,
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBmycURFh_JOIMGJO0XwWmk1kkrkpXa_DE4zaQ4dRcv1CXy23TIagqGPsY89NVLuhTW8xp54yqSQahYdENU4LESwZwrprbV_bfaLlLEWnHEKsoJIVLoPF69qOK_BUtYjNtm-L7kdQXb88IOKhEojVKAbzne0KxZrjHYz_7wwqW3Kbg",
+      "stock": 32,
+      "rating": 4.6
+    },
+    {
+      "id": 3,
+      "name": "Minimalist Watch",
+      "description": "Elegant timepiece with Japanese quartz movement. Features a sleek design that complements any outfit.",
+      "category": "Timeless design",
+      "price": 129.99,
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCgyoOvoJtzDVyfu3oD8prH0laCfwz1gd8QKscv0WFEYsCjLaXO2DVJF4eboV6tvVZwuUeEHcrUJd-uZlDqrXDLOM91ZLxhdtI9twdXi3j_x8lgS92oRLQGoBw1BPfl-8YEzOpGsQs-Zocu7VkaJ5Ys2sFTpJeie6Ahc7J9v5ZM84vbYCoYeBwou4EAglFex72Qeob2T1b6rffRIlZ_NDmF_9c98zFOZni6LlwvsZetn635qLhFJ2rZSh6xq749G_5RQcAU7qVUF48",
+      "stock": 28,
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "name": "Premium Sunglasses",
+      "description": "UV protection polarized sunglasses with durable frame. Protect your eyes in style with these designer shades.",
+      "category": "UV protection polarized",
+      "price": 159.99,
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBcL36CYZ6FEooNJ9kkrY6VOVsB97dZrj2KX4eIGDh1XBCyFoxvRloyWTucI0NPxnUk9SMGV23kgAK5weYwHuBWBhv8X4s4FjEuaI0kXYBRl9oRbq82j6DG0IiJ_l6celRMB7KCBxYVgTA7hmm5mfY31fpzryG_83iYGr8GoYGB2wQ2Vp3OAVe8zMm_vdF2ayc_GD5y-VQwWbOQrS88-PwAueAQlCsoimPrX3yvAD6v4S5QM2oQ4Pnv3rzgUApLLRZOvX46-BKagic",
+      "stock": 56,
+      "rating": 4.7
+    },
+    {
+      "id": 5,
+      "name": "Smart Fitness Tracker",
+      "description": "Track your health and fitness goals with this advanced wearable. Monitor heart rate, sleep, and activity levels.",
+      "category": "Health & Fitness",
+      "price": 99.99,
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400&h=400&fit=crop",
+      "badge": "Popular",
+      "stock": 67,
+      "rating": 4.5
+    },
+    {
+      "id": 6,
+      "name": "Leather Backpack",
+      "description": "Premium leather backpack with laptop compartment. Durable construction meets sophisticated style.",
+      "category": "Bags & Accessories",
+      "price": 179.99,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
+      "stock": 23,
+      "rating": 4.8
+    },
+    {
+      "id": 7,
+      "name": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker with deep bass and waterproof design. Ideal for outdoor adventures and parties.",
+      "category": "Portable Audio",
+      "price": 89.99,
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552231692?w=400&h=400&fit=crop",
+      "badge": "Hot",
+      "stock": 74,
+      "rating": 4.6
+    },
+    {
+      "id": 8,
+      "name": "Ergonomic Office Chair",
+      "description": "Comfortable ergonomic chair with lumbar support and adjustable height for long working hours.",
+      "category": "Office Furniture",
+      "price": 299.99,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop",
+      "stock": 18,
+      "rating": 4.7
+    },
+    {
+      "id": 9,
+      "name": "Mechanical Keyboard",
+      "description": "RGB mechanical keyboard with tactile switches. Designed for gamers and productivity enthusiasts.",
+      "category": "Computer Accessories",
+      "price": 149.99,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop",
+      "badge": "New",
+      "stock": 41,
+      "rating": 4.8
+    },
+    {
+      "id": 10,
+      "name": "4K Action Camera",
+      "description": "Capture stunning 4K videos and photos with this compact action camera. Perfect for travel and sports.",
+      "category": "Cameras & Gear",
+      "price": 219.99,
+      "image": "https://images.unsplash.com/photo-1508896694512-1eade558679c?w=400&h=400&fit=crop",
+      "stock": 29,
+      "rating": 4.5
+    },
+    {
+      "id": 11,
+      "name": "Ceramic Coffee Mug Set",
+      "description": "Set of premium ceramic coffee mugs with modern design. Microwave and dishwasher safe.",
+      "category": "Home & Kitchen",
+      "price": 39.99,
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=400&fit=crop",
+      "stock": 120,
+      "rating": 4.4
+    },
+    {
+      "id": 12,
+      "name": "Electric Kettle",
+      "description": "Fast-boiling electric kettle with auto shut-off and stainless steel body.",
+      "category": "Home Appliances",
+      "price": 69.99,
+      "image": "https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?w=400&h=400&fit=crop",
+      "badge": "Popular",
+      "stock": 52,
+      "rating": 4.6
+    }
+  ]
+}
